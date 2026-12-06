@@ -268,6 +268,15 @@
           "agotado": false,
           "foto": "canastainferiores.jpg",
           "descripcion": ""
+        },
+        {
+          "nombre": "Bolso matero de gamuza",
+          "precio_base": 28500,
+          "descuento": null,
+          "rating": "",
+          "agotado": false,
+          "foto": "/assets/uploads/20261206_175558.jpg",
+          "descripcion": ""
         }
       ]
     },
