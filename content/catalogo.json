@@ -6,6 +6,15 @@
       "foto_portada": "bordemetal.jpg",
       "productos": [
         {
+          "nombre": "Camionero negro cuero repujado",
+          "precio_base": 24900,
+          "descuento": null,
+          "rating": "",
+          "agotado": false,
+          "foto": "/assets/uploads/20261206_175251.jpg",
+          "descripcion": ""
+        },
+        {
           "nombre": "Imperial con virola de alpaca",
           "precio_base": 26500,
           "descuento": null,
@@ -42,12 +51,30 @@
           "descripcion": ""
         },
         {
+          "nombre": "Torpedo negro liso",
+          "precio_base": 23500,
+          "descuento": null,
+          "rating": "",
+          "agotado": false,
+          "foto": "/assets/uploads/20261206_175331.jpg",
+          "descripcion": ""
+        },
+        {
           "nombre": "Cuero avejentado con virola de alpaca cincelada al lacre",
           "precio_base": 48823,
           "descuento": 15,
           "rating": "",
           "agotado": false,
           "foto": "bordemetalmostaza.jpg",
+          "descripcion": ""
+        },
+        {
+          "nombre": "Imperial de algarrobo",
+          "precio_base": 21900,
+          "descuento": null,
+          "rating": "",
+          "agotado": false,
+          "foto": "/assets/uploads/20261206_175401.jpg",
           "descripcion": ""
         },
         {
