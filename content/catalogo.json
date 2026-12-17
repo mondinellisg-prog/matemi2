@@ -127,7 +127,7 @@
           "precio_base": 32000,
           "descuento": null,
           "rating": "",
-          "agotado": false,
+          "agotado": true,
           "foto": "camionerovirolainvertida.jpg",
           "descripcion": ""
         },
@@ -136,7 +136,7 @@
           "precio_base": 39500,
           "descuento": null,
           "rating": "",
-          "agotado": false,
+          "agotado": true,
           "foto": "imperialromadealgarrobo.jpg",
           "descripcion": ""
         },
@@ -353,7 +353,7 @@
           "precio_base": 6699,
           "descuento": null,
           "rating": "4.9",
-          "agotado": false,
+          "agotado": true,
           "foto": "reiverdetradicional.jpg",
           "descripcion": ""
         },
@@ -371,7 +371,7 @@
           "precio_base": 7683,
           "descuento": 5,
           "rating": "4.8",
-          "agotado": false,
+          "agotado": true,
           "foto": "canariassuave.jpg",
           "descripcion": ""
         }
