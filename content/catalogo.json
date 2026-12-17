@@ -256,7 +256,7 @@
           "precio_base": 29375,
           "descuento": 20,
           "rating": "4.9",
-          "agotado": false,
+          "agotado": true,
           "foto": "canastaprint.jpg",
           "descripcion": ""
         },
@@ -317,7 +317,7 @@
           "precio_base": 6899,
           "descuento": null,
           "rating": "4.9",
-          "agotado": true,
+          "agotado": false,
           "foto": "reiverdepremium.jpg",
           "descripcion": ""
         },
